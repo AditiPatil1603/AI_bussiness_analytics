@@ -1,0 +1,17 @@
+<CodeBlock language="text">pycache/
+*.pyc
+
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+venv/
+.venv/
+
+data/faiss_index/
+*.db
+
+weekly_report.pdf
+weekly_report_chart.png
+</CodeBlock>

@@ -1,0 +1,30 @@
+### Leave Policy
+Employees are entitled to 18 paid leaves per calendar year, credited monthly at 1.5 days per month.
+Leave requests must be submitted through the HR portal at least 3 working days in advance, except for medical emergencies.
+Unused leaves up to a maximum of 10 days can be carried forward to the next calendar year.
+Sick leave beyond 3 consecutive days requires a medical certificate to be submitted to HR.
+Maternity leave is 26 weeks as per statutory guidelines, and paternity leave is 2 weeks.
+
+### Work From Home Policy
+Employees may work from home up to 2 days per week with prior approval from their reporting manager.
+Employees must be available on official communication channels during working hours (10 AM to 7 PM) when working remotely.
+WFH requests should be raised at least 1 day in advance via the internal portal.
+Full-time remote work arrangements require special approval from the department head and HR.
+
+### Expense Reimbursement Policy
+Employees can claim reimbursement for approved business expenses such as travel, client meals, and internet bills.
+All expense claims must be submitted with valid bills/invoices within 15 days of the expense being incurred.
+Claims above INR 5000 require prior approval from the reporting manager before the expense is incurred.
+Reimbursements are processed within 7 working days of claim approval and credited with the next payroll cycle.
+
+### IT Security Policy
+Employees must use company-approved VPN when accessing internal systems from outside the office network.
+Passwords must be changed every 90 days and must not be shared with anyone, including colleagues.
+Company laptops must have disk encryption and endpoint security software enabled at all times.
+Any suspected security incident, phishing email, or data leak must be reported to the IT Security team within 1 hour of discovery.
+
+### Performance Review Policy
+Performance reviews are conducted twice a year, in April and October.
+Employees are evaluated on goal achievement, peer feedback, and manager assessment.
+Promotions and salary revisions are primarily linked to the April review cycle.
+Employees under Performance Improvement Plans (PIP) are reviewed monthly for 3 months.
